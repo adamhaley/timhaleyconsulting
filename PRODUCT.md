@@ -62,11 +62,13 @@ All are peers of Tim's.
 ## Existing assets
 
 - `documents/brand/logo.svg`: the logo, three overlapping curves above "TIM HALEY /
-  CONSULTING", navy `#092348`. Tim likes it. (He also has wide and square versions as PNG and JPG.)
+  CONSULTING", one navy `#092348` shape on a transparent background. Tim likes it. Recolour it
+  by changing its fill; Tim also has an inverted (light on dark) copy, plus wide and square
+  versions as PNG and JPG.
 - `documents/brand/linkedin-banner.jpeg`: his LinkedIn banner, dark blue, curves in light blue
   and gold, tagline "Thermal Processing Authority : Food Safety : Regulatory Compliance".
 - `photo.jpeg`: a casual outdoor photo (low resolution). A professional studio headshot (dark
-  jacket, grey background) exists but isn't in the repo yet.
+  jacket, grey background) exists but isn't in the repo yet; it is AI-generated, and Tim knows.
 - No video. No testimonials.
 
 ## About Tim
@@ -145,7 +147,8 @@ number, client names or any specific client work: "just general information." Hi
 
 ## Open questions
 
-1. Logo colour: does "warmer" extend to the logo itself, or only the banner and site?
+1. Logo colour: does "warmer" extend to the logo itself, or only the banner and site? Adam
+   leans towards warm; the design directions can show the logo in warm colours.
 2. A CV without his home address and phone number, for the CV link.
 3. The free "teaser" offer, if any.
 4. The contact form's recipient address.
