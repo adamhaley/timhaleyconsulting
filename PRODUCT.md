@@ -67,8 +67,9 @@ All are peers of Tim's.
   versions as PNG and JPG.
 - `documents/brand/linkedin-banner.jpeg`: his LinkedIn banner, dark blue, curves in light blue
   and gold, tagline "Thermal Processing Authority : Food Safety : Regulatory Compliance".
-- `photo.jpeg`: a casual outdoor photo (low resolution). A professional studio headshot (dark
-  jacket, grey background) exists but isn't in the repo yet; it is AI-generated, and Tim knows.
+- `documents/brand/headshot.png`: the studio-style headshot (dark jacket, light blue shirt),
+  840x1000 with a transparent background. It is AI-generated, and Tim knows.
+- `photo.jpeg`: a casual outdoor photo (low resolution, 393x393).
 - No video. No testimonials.
 
 ## About Tim
@@ -155,4 +156,4 @@ number, client names or any specific client work: "just general information." Hi
 5. Anyone besides Tim editing the site.
 6. How often publications and software downloads are added.
 7. Chatbot sources and what stays private (later).
-8. The studio headshot and the PNG/JPG logo versions, still to be sent.
+8. The PNG/JPG and inverted logo versions, still to be sent.
