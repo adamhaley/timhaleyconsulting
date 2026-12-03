@@ -1,7 +1,8 @@
 # Tim Haley Consulting
 
 Website refresh for Tim Haley Consulting (thermal processing consulting). Scope, audiences,
-pages and features are in `documents/PRD.md`.
+pages and features are in `documents/PRD.md`; Tim's own brief, `PRODUCT.md`, overrides it
+where they differ.
 
 ## Design phase (now)
 
@@ -10,17 +11,19 @@ HTML and CSS with no build step.
 
 - Tokens are CSS custom properties in `design/styles.css`; every page in `design/` uses only
   that stylesheet. Show each component once in the style guide and reuse it in comps.
-- Copy comes from the PRD or the plan. No lorem ipsum, and no claims about Tim or his work that
-  aren't in the PRD.
+- Copy comes from `PRODUCT.md`, the PRD or the plan. No lorem ipsum, and no claims about Tim or
+  his work that aren't in them.
 - Check with `static-check design` (every local link and asset exists).
 
-## Brand reference
+## Brief and brand
 
-`documents/brand/linkedin-banner.jpeg` is Tim's current LinkedIn banner: a mark of three
-overlapping bell curves (blue to gold), the wordmark "Tim Haley Consulting" and the line
-"Thermal Processing Authority : Food Safety : Regulatory Compliance". Treat the mark and
-wordmark as his existing logo: use them, don't redesign them. Tim's own design answers, in
-`PRODUCT.md` once it exists, take precedence over anything inferred from the banner.
+`PRODUCT.md` is the design and content brief from Tim's discovery answers, notably: warm
+colours, not blue; real photography, no drawings; no testimonials, video or chatbot in the first
+release.
+
+`documents/brand/logo.svg` is Tim's logo (three overlapping curves above "TIM HALEY /
+CONSULTING"): use it, don't redesign it. Its colour is still open (see `PRODUCT.md`).
+`documents/brand/linkedin-banner.jpeg` is his LinkedIn banner, a reference only.
 
 ## Later
 

@@ -1,0 +1,158 @@
+# Product brief: Tim Haley Consulting
+
+The design and content brief, from Tim's discovery answers (December 2026). Where it differs
+from `documents/PRD.md`, this file wins: the PRD was written before Tim was interviewed. Quoted
+lines are Tim's own words. Make no claims about Tim or his work beyond what is here or in the PRD.
+
+## Who it's for
+
+- **Best-fit clients:** food manufacturers that thermally process foods (e.g. canning
+  companies); equipment manufacturers that build industrial equipment to thermally process foods
+  (e.g. retort manufacturers); university extension services that support small food producers.
+- **Who makes contact:** engineers and thermal process managers.
+- **How they find Tim today:** LinkedIn and word of mouth.
+
+## First ten seconds
+
+A visitor should think and feel: "Solid history of experience in the thermal processing of
+canned foods, solid expertise, reputable, knowledgeable of FDA and USDA regulations, leadership
+ability, results and quality oriented, satisfaction guarantee."
+
+## How to stand apart
+
+Peers' sites are "too technical, not client centered or solution focused. Other websites promote
+technical ability without focusing on clients needs and solutions." Lead with the client's
+problem and the solution; keep the technical depth for the people who look for it.
+
+## Brand feel
+
+- **Should feel:** confidence, reliability, expertise, integrity, approachable, value.
+- **Must not feel:** distance, cold, barriers, expensive.
+- **Scales (1 = left word, 5 = right word):** traditional / modern 3; quiet / bold 4;
+  technical / human 3; corporate / personal 5; minimal / rich 3.
+- **How adventurous:** somewhere between safe and surprising.
+
+## Colour
+
+Warm. "Warm colors are not purple, blue or in that range. Warm colors can be red, orange, green,
+yellow, or any shade thereof." Blue is "used a lot by my competitors and is a cold color." Avoid
+a cold white background. Tim is "open to changing the logo banner to a warmer color"; whether
+that extends to the logo itself is still open (see below).
+
+## Photography
+
+Real images: a mix of Tim and his work plus industrial imagery. No abstract images or drawings.
+Settings Tim works in: lab, plant floor, retorts, well-made tools, lecture hall.
+
+## Reference sites
+
+All are peers of Tim's.
+
+- **https://www.tcal.com** (liked): the large intro message on the front page ("Your Complete
+  Safety & Compliance Partner for Low-Acid Canned & Acidified Foods"), clear links to services at
+  the top, its organisation and layout. Would change: "warmer colors and photo on the main page
+  rather than graphic drawing. Not a cold white background but something warmer."
+- **https://www.jbtmarrel.com** (liked): the slideshow of photos on the home page. Would change:
+  the option boxes look "blocky", not "very artistically designed".
+- **https://www.campdenbri.co.uk/** (liked): the photos. Would change: they take up too much of
+  the screen, so you have to scroll to read the home page text; also "blocky".
+- **https://www.iehinc.com/food-safety-consulting/** (disliked): "Bland - not engaging." Cold
+  colours, poor layout.
+
+## Existing assets
+
+- `documents/brand/logo.svg`: the logo, three overlapping curves above "TIM HALEY /
+  CONSULTING", one navy `#092348` shape on a transparent background. Tim likes it. Recolour it
+  by changing its fill; Tim also has an inverted (light on dark) copy, plus wide and square
+  versions as PNG and JPG.
+- `documents/brand/linkedin-banner.jpeg`: his LinkedIn banner, dark blue, curves in light blue
+  and gold, tagline "Thermal Processing Authority : Food Safety : Regulatory Compliance".
+- `photo.jpeg`: a casual outdoor photo (low resolution). A professional studio headshot (dark
+  jacket, grey background) exists but isn't in the repo yet; it is AI-generated, and Tim knows.
+- No video. No testimonials.
+
+## About Tim
+
+Use his short bio as the overview, linking to a fuller CV. Never show his home address, phone
+number, client names or any specific client work: "just general information." His bio:
+
+> Tim Haley, Ph.D., is a food scientist, engineer, and industry executive with more than four
+> decades of experience in thermal processing, food process engineering, process automation,
+> food safety, regulatory affairs, and technical leadership.
+>
+> His career began as a process engineer with the National Food Processors Association,
+> establishing thermal processes and evaluating process deviations for the food industry. He
+> later joined TechniCAL, where he managed development of the LOG-TEC retort control system.
+>
+> As co-founder and Vice President of Allpax Products, Dr. Haley helped develop retort automation
+> systems for the low-acid canned food industry and served as the company's thermal process and
+> regulatory authority. He subsequently served as Director of the Computer Integrated Food
+> Manufacturing Center at Purdue University, leading multidisciplinary research in food
+> processing, automation, process control, and manufacturing technology.
+>
+> Dr. Haley spent 18 years with Bush Brothers & Company, first as Director of Regulatory Affairs
+> and later as Vice President of Science and Technology, where he led the company's Food Safety,
+> Quality and Regulatory organization.
+>
+> His career has also included leadership of technical organizations. He was the first Executive
+> Director of the Institute for Thermal Processing Specialists (IFTPS), served on its Board of
+> Directors and technical committees, and chaired the Grocery Manufacturers Association Thermal
+> Process Committee.
+>
+> Today, Dr. Haley is an Adjunct Assistant Professor in the Department of Food Science at the
+> University of Tennessee and Principal Consultant with Tim Haley Consulting.
+>
+> His technical work encompasses thermal process design and validation, empirical and numerical
+> heat-transfer modeling, retort automation and control-system validation, regulatory
+> compliance, HACCP, process control, and food safety. He remains actively engaged in research and
+> publishing, with particular interest in the mathematical modeling and practical application of
+> thermal process calculation methods.
+>
+> Dr. Haley holds a Ph.D. in Food Engineering from Cornell University and a B.S. with a double
+> major in Microbiology and Food Science and Nutrition from Brigham Young University.
+
+## What the site does
+
+- **Editing:** Tim updates it himself, mainly wording (changing client needs, skills, new
+  services or products), roughly every six months.
+- **Content types:**
+
+  | Type | Frequency | Fields |
+  |---|---|---|
+  | Articles / insights | About one a quarter | Title, date, text, images and charts |
+  | Speaking and events | About one talk a year | Title, date, location, venue |
+  | Publications | Not given | Citation, DOI link, abstract |
+  | Downloadable resources (software) | Not given | Name, description, version, file, link |
+
+  Not wanted: videos, FAQs, case studies, testimonials, training courses or workshops,
+  newsletter.
+- **Contact form:** goes to Tim. Fields: name, message, email and/or phone. No CRM, no booking
+  calendar.
+- **LinkedIn:** link to Tim's profile.
+- **Chatbot:** wanted later, not in the first version ("to assure that everything else is
+  good").
+- **Reason to get in touch:** Tim: "I think I need to determine a motivation for clients to
+  contact me and make this evident on my website. Perhaps I should offer something free as a
+  teaser." Not decided yet.
+
+## Changes from the PRD
+
+- No testimonials exist: drop testimonial sections; use credentials and experience as proof.
+- No intro video, video content or HeyGen avatar for now; no chatbot in the first release.
+- No FAQ content type.
+- Contact form: name, message, email and/or phone, not the PRD's organisation and service
+  interest fields.
+- Colour: warm, not blue, overriding any navy-led direction.
+- Target date: Tim's keynote in March 2027, "a good deadline but it isn't a requirement."
+
+## Open questions
+
+1. Logo colour: does "warmer" extend to the logo itself, or only the banner and site? Adam
+   leans towards warm; the design directions can show the logo in warm colours.
+2. A CV without his home address and phone number, for the CV link.
+3. The free "teaser" offer, if any.
+4. The contact form's recipient address.
+5. Anyone besides Tim editing the site.
+6. How often publications and software downloads are added.
+7. Chatbot sources and what stays private (later).
+8. The studio headshot and the PNG/JPG logo versions, still to be sent.
