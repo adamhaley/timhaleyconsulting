@@ -1,6 +1,7 @@
 # Product brief: Tim Haley Consulting
 
-The design and content brief, from Tim's discovery answers (December 2026). Where it differs
+The design and content brief, from Tim's discovery answers and his answers to the CMS
+questions (both December 2026). Where it differs
 from `documents/PRD.md`, this file wins: the PRD was written before Tim was interviewed. Quoted
 lines are Tim's own words. Make no claims about Tim or his work beyond what is here or in the PRD.
 
@@ -34,6 +35,9 @@ problem and the solution; keep the technical depth for the people who look for i
 
 ## Colour
 
+**Chosen direction: Hearth** (December 2026), the dark oxblood ground with ember and gold
+from `design/directions/hearth.html`. Tim picked it from the three directions.
+
 Warm. "Warm colors are not purple, blue or in that range. Warm colors can be red, orange, green,
 yellow, or any shade thereof." Blue is "used a lot by my competitors and is a cold color." Avoid
 a cold white background. Tim is "open to changing the logo banner to a warmer color"; whether
@@ -63,12 +67,18 @@ All are peers of Tim's.
 
 - `documents/brand/logo.svg`: the logo, three overlapping curves above "TIM HALEY /
   CONSULTING", one navy `#092348` shape on a transparent background. Tim likes it. Recolour it
-  by changing its fill; Tim also has an inverted (light on dark) copy, plus wide and square
-  versions as PNG and JPG.
+  by changing its fill.
+- `documents/brand/logo-wide.png` (1521x1034) and `logo-square.png` (1254x1254, with a rule
+  between the name and "CONSULTING"): navy on white. The inverted (light on dark) version Tim
+  mentioned hasn't come through; recolouring the SVG covers it.
 - `documents/brand/linkedin-banner.jpeg`: his LinkedIn banner, dark blue, curves in light blue
   and gold, tagline "Thermal Processing Authority : Food Safety : Regulatory Compliance".
 - `documents/brand/headshot.png`: the studio-style headshot (dark jacket, light blue shirt),
   840x1000 with a transparent background. It is AI-generated, and Tim knows.
+- `documents/brand/headshot-grey.png`: the same headshot, 1024x1024 on a grey studio
+  background.
+- Tim's CV (PDF) is in `documents/private/`, which git ignores: it has his home address, and
+  this repo is public. Make the web version from it without the address.
 - `photo.jpeg`: a casual outdoor photo (low resolution, 393x393).
 - No video. No testimonials.
 
@@ -114,24 +124,35 @@ number, client names or any specific client work: "just general information." Hi
 
 ## What the site does
 
-- **Editing:** Tim updates it himself, mainly wording (changing client needs, skills, new
-  services or products), roughly every six months.
+- **Editing:** only Tim edits the site, signing in with his Google account. He mainly
+  changes wording (changing client needs, skills, new services or products), roughly every six
+  months.
 - **Content types:**
 
   | Type | Frequency | Fields |
   |---|---|---|
-  | Articles / insights | About one a quarter | Title, date, text, images and charts |
-  | Speaking and events | About one talk a year | Title, date, location, venue |
-  | Publications | Not given | Citation, DOI link, abstract |
-  | Downloadable resources (software) | Not given | Name, description, version, file, link |
+  | Articles / insights | About one a quarter | Title, date, text, images, charts and equations |
+  | Speaking and events | About one talk a year | Title, date, location, venue (a simple list) |
+  | Publications | About one a quarter | Citation, DOI link, abstract |
+
+  - **Editor:** Word-style formatting with buttons (bold, headings, lists), not markdown. Most of
+    Tim's articles have graphs and equations, so the editor needs equations as well as images.
+  - **Publications:** roughly 18, all listed. Import them from his ORCID record
+    (https://orcid.org/0009-0002-4255-7731) rather than typing them in.
+  - **Talks:** a simple list on the About page; no page per talk. His CV lists past invited
+    talks to seed it from.
+  - **Software downloads:** not in the first release. Tim has no software yet; later he may
+    offer a free version with limited features as a teaser for a paid, fuller one.
 
   Not wanted: videos, FAQs, case studies, testimonials, training courses or workshops,
   newsletter.
 - **Contact form:** goes to Tim. Fields: name, message, email and/or phone. No CRM, no booking
   calendar.
+- **Email:** Tim has tim@ and info@ at his domain, set up through his Squarespace account. Keep
+  both working when the site moves; they forward to his own inbox, and the form sends there.
 - **LinkedIn:** link to Tim's profile.
 - **Chatbot:** wanted later, not in the first version ("to assure that everything else is
-  good").
+  good"), also because he isn't sure yet which documents it could learn from.
 - **Reason to get in touch:** Tim: "I think I need to determine a motivation for clients to
   contact me and make this evident on my website. Perhaps I should offer something free as a
   teaser." Not decided yet.
@@ -141,6 +162,7 @@ number, client names or any specific client work: "just general information." Hi
 - No testimonials exist: drop testimonial sections; use credentials and experience as proof.
 - No intro video, video content or HeyGen avatar for now; no chatbot in the first release.
 - No FAQ content type.
+- No software downloads in the first release.
 - Contact form: name, message, email and/or phone, not the PRD's organisation and service
   interest fields.
 - Colour: warm, not blue, overriding any navy-led direction.
@@ -148,12 +170,8 @@ number, client names or any specific client work: "just general information." Hi
 
 ## Open questions
 
-1. Logo colour: does "warmer" extend to the logo itself, or only the banner and site? Adam
-   leans towards warm; the design directions can show the logo in warm colours.
-2. A CV without his home address and phone number, for the CV link.
-3. The free "teaser" offer, if any.
-4. The contact form's recipient address.
-5. Anyone besides Tim editing the site.
-6. How often publications and software downloads are added.
-7. Chatbot sources and what stays private (later).
-8. The PNG/JPG and inverted logo versions, still to be sent.
+1. Logo colour: does "warmer" extend to the logo itself, or only the banner and site? Hearth
+   shows it in gold.
+2. The free "teaser" offer, if any (the software idea is for later).
+3. Chatbot sources and what stays private (later).
+4. The inverted logo file, if Tim still wants it used as-is.
